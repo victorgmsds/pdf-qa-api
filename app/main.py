@@ -55,7 +55,7 @@ async def ask(
     # Limita o contexto a 10.000 caracteres para economizar tokens
     context = text[:10000]
 
-    # Chama o Claude
+    # Chama o Groq
     answer = ask_groq(context=context, question=question)
 
     # Salva no banco

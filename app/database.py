@@ -15,7 +15,7 @@ class QAHistory(Base):
     id = Column(Integer, primary_key=True, index=True)
     filename = Column(String, nullable=False)       # nome do PDF enviado
     question = Column(Text, nullable=False)         # pergunta do usuário
-    answer = Column(Text, nullable=False)           # resposta do Claude
+    answer = Column(Text, nullable=False)           # resposta do Groq
     created_at = Column(DateTime, default=datetime.now)
 
 # Cria as tabelas no banco (roda na inicialização)
